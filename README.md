@@ -15,9 +15,10 @@ Blockchain infrastructure, applied AI agents, and open-source tools.
 - Accelerate App Development with Antigravity and Agents CLI, Google Cloud
 - Govern AI for Safety, Compliance, and Cost, Google Cloud
 
+[Google Skills profile](https://www.skills.google/public_profiles/e9f17d00-b4ac-4b98-b654-db598b9bbebf) · [Credly](https://www.credly.com/users/lucas-salles.1dd95d41)
+
 ## Elsewhere
 
 - Games: https://helyxlab.itch.io
-- Credly: https://www.credly.com/users/lucas-salles.1dd95d41
 
 Built with curiosity. Inspired by humanity.
